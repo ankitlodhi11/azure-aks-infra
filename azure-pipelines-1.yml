@@ -16,7 +16,7 @@ stages:
           inputs:
             provider: 'azurerm'
             command: 'init'
-            workingDirectory: '$(System.DefaultWorkingDirectory)/environments /dev'
+            workingDirectory: '$(System.DefaultWorkingDirectory)/environments/dev'
             backendServiceArm: 'rajeev-sc'
             backendAzureRmResourceGroupName: 'rajeev-state-file'
             backendAzureRmStorageAccountName: 'ado123492921'
