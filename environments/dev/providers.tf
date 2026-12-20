@@ -8,14 +8,14 @@ terraform {
     }
   }
   backend "azurerm" {
-    resource_group_name  = "anuj-rg-bc"
-    storage_account_name = "anujstatefile123"
+    resource_group_name  = "rajeev-state-file"
+    storage_account_name = "ado123492921"
     container_name       = "tfstate"
-    key                  = "anuj.terraform.tfstate"
+    key                  = "dev.terraform.tfstate"
   }
 }
 
 provider "azurerm" {
   features {}
-  subscription_id = "b83d647a-468f-4198-a5d6-44ea2c5c8bf3"
+  subscription_id = "96e1ed71-cfa4-4058-8446-0cc8d9e9f204"
 }
